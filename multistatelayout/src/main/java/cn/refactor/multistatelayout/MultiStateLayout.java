@@ -222,6 +222,17 @@ public class MultiStateLayout extends FrameLayout {
     }
 
     /**
+     * Check if the current state is the specified state.
+     *
+     * @param state state
+     * @return true if the current state matches the specified state
+     */
+    @SuppressWarnings("unused")
+    public boolean isState(@State int state) {
+        return getState() == state;
+    }
+
+    /**
      * @return Current state is customise state
      */
     @SuppressWarnings("unused")
